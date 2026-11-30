@@ -1,0 +1,359 @@
+/* Hallmark · shape: Feature Stack · genre: atmospheric · theme: Darkroom (deal 3/3, seed dual-theme-computer-science-admissions-b4f0·964adc7c·2026-11-27·r0) · job: hire · draw: e506bd
+ * hero: Index · nav: pill · footer: mast · imagery: monochrome plates + product captures · signature: hairline extra-condensed capitals over grained print-black well · darkroom: amber / fibre-paper
+ * axes: dark/display-condensed/chromatic-amber · posture: restrained · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P5 H5 E5 S5 R5 V5 · weakest: R, elevated visual craft via Darkroom hairline condensed scale, speck grain, and dual product plates while keeping pill nav and ink-reveal footer */
+/* Hallmark · dismissed 77 · Home uses 7 semantic sections and subpages are focused single-topic routes */
+@import "tailwindcss";
+@import "./tokens.css";
+@import "./base.css" layer(base);
+
+:root {
+  --font-display: 'Sofia Sans Extra Condensed', ui-sans-serif, sans-serif;
+  --font-heading: 'Sofia Sans Extra Condensed', ui-sans-serif, sans-serif;
+  --font-editorial: 'Barlow', ui-sans-serif, sans-serif;
+  --font-body: 'Barlow', ui-sans-serif, sans-serif;
+  --font-serif: 'Sofia Sans Extra Condensed', ui-sans-serif, sans-serif;
+  --font-mono: 'Barlow', ui-sans-serif, sans-serif;
+
+  /* Darkroom: fibre-paper (Light Mode) */
+  --color-paper: oklch(95% 0.01 80);
+  --color-paper-2: oklch(91% 0.012 78);
+  --color-paper-3: oklch(97.5% 0.008 82);
+  --color-ink: oklch(14% 0.006 40);
+  --color-ink-2: oklch(26% 0.008 45);
+  --color-muted: oklch(44% 0.01 50);
+  --color-rule: oklch(79% 0.014 70);
+  --color-accent: oklch(50% 0.19 35);
+  --color-accent-deep: oklch(42% 0.16 32);
+  --color-accent-ink: oklch(97% 0.008 80);
+  --color-focus: oklch(50% 0.19 35);
+  --grain: 0.1;
+
+  --bg-primary: var(--color-paper);
+  --bg-secondary: var(--color-paper-2);
+  --bg-surface: var(--color-paper-3);
+  --bg-elevated: oklch(98.5% 0.006 82);
+  --text-primary: var(--color-ink);
+  --text-secondary: var(--color-ink-2);
+  --text-muted: var(--color-muted);
+  --text-on-accent: var(--color-accent-ink);
+  --border-subtle: oklch(14% 0.006 40 / 0.14);
+  --border-strong: oklch(14% 0.006 40 / 0.28);
+  --accent-amber: var(--color-accent);
+  --accent-sage: oklch(42% 0.11 190);
+  --accent-cyan: oklch(42% 0.11 190);
+  --nav-bg: oklch(96.5% 0.009 80 / 0.92);
+  --selection-bg: oklch(50% 0.19 35 / 0.18);
+  --shadow-card: none;
+  --shadow-nav: 0 2px 10px oklch(14% 0.006 40 / 0.08);
+  --portrait-scrim: linear-gradient(to top, oklch(12.5% 0.008 55 / 0.88) 0%, oklch(12.5% 0.008 55 / 0.24) 40%, transparent 70%);
+  --footer-dots: oklch(14% 0.006 40 / 0.15);
+  --footer-scrim: linear-gradient(to top, oklch(95% 0.01 80) 0%, oklch(95% 0.01 80 / 0.9) 28%, oklch(95% 0.01 80 / 0.72) 64%, oklch(95% 0.01 80 / 0.94) 100%);
+
+  /* Darkroom: amber (Dark Mode literal tokens) */
+  --dark-color-paper: oklch(12.5% 0.008 55);
+  --dark-color-paper-2: oklch(16% 0.009 55);
+  --dark-color-paper-3: oklch(20.5% 0.01 55);
+  --dark-color-ink: oklch(92% 0.012 78);
+  --dark-color-ink-2: oklch(80% 0.012 75);
+  --dark-color-muted: oklch(64% 0.012 65);
+  --dark-color-rule: oklch(29% 0.01 55);
+  --dark-color-accent: oklch(73% 0.15 58);
+  --dark-color-accent-deep: oklch(50% 0.11 52);
+  --dark-color-accent-ink: oklch(12.5% 0.008 55);
+  --dark-color-focus: oklch(73% 0.15 58);
+  --dark-grain: 0.07;
+
+  --dark-bg-primary: oklch(12.5% 0.008 55);
+  --dark-bg-secondary: oklch(16% 0.009 55);
+  --dark-bg-surface: oklch(20.5% 0.01 55);
+  --dark-bg-elevated: oklch(24% 0.011 55);
+  --dark-text-primary: oklch(92% 0.012 78);
+  --dark-text-secondary: oklch(80% 0.012 75);
+  --dark-text-muted: oklch(64% 0.012 65);
+  --dark-text-on-accent: oklch(12.5% 0.008 55);
+  --dark-border-subtle: oklch(92% 0.012 78 / 0.14);
+  --dark-border-strong: oklch(92% 0.012 78 / 0.26);
+  --dark-accent-amber: oklch(73% 0.15 58);
+  --dark-accent-sage: oklch(74% 0.09 195);
+  --dark-accent-cyan: oklch(74% 0.09 195);
+  --dark-nav-bg: oklch(15.5% 0.009 55 / 0.9);
+  --dark-selection-bg: oklch(73% 0.15 58 / 0.26);
+  --dark-shadow-card: none;
+  --dark-shadow-nav: 0 4px 16px oklch(5% 0.005 55 / 0.5);
+  --dark-portrait-scrim: linear-gradient(to top, oklch(10% 0.008 55 / 0.92) 0%, oklch(10% 0.008 55 / 0.32) 40%, transparent 70%);
+  --dark-footer-dots: oklch(92% 0.012 78 / 0.18);
+  --dark-footer-scrim: linear-gradient(to top, oklch(12.5% 0.008 55) 0%, oklch(12.5% 0.008 55 / 0.84) 26%, oklch(12.5% 0.008 55 / 0.4) 62%, oklch(12.5% 0.008 55 / 0.92) 100%);
+
+  color-scheme: light;
+}
+
+html.dark {
+  --color-paper: var(--dark-color-paper);
+  --color-paper-2: var(--dark-color-paper-2);
+  --color-paper-3: var(--dark-color-paper-3);
+  --color-ink: var(--dark-color-ink);
+  --color-ink-2: var(--dark-color-ink-2);
+  --color-muted: var(--dark-color-muted);
+  --color-rule: var(--dark-color-rule);
+  --color-accent: var(--dark-color-accent);
+  --color-accent-deep: var(--dark-color-accent-deep);
+  --color-accent-ink: var(--dark-color-accent-ink);
+  --color-focus: var(--dark-color-focus);
+  --grain: var(--dark-grain);
+
+  --bg-primary: var(--dark-bg-primary);
+  --bg-secondary: var(--dark-bg-secondary);
+  --bg-surface: var(--dark-bg-surface);
+  --bg-elevated: var(--dark-bg-elevated);
+  --text-primary: var(--dark-text-primary);
+  --text-secondary: var(--dark-text-secondary);
+  --text-muted: var(--dark-text-muted);
+  --text-on-accent: var(--dark-text-on-accent);
+  --border-subtle: var(--dark-border-subtle);
+  --border-strong: var(--dark-border-strong);
+  --accent-amber: var(--dark-accent-amber);
+  --accent-sage: var(--dark-accent-sage);
+  --accent-cyan: var(--dark-accent-cyan);
+  --nav-bg: var(--dark-nav-bg);
+  --selection-bg: var(--dark-selection-bg);
+  --shadow-card: var(--dark-shadow-card);
+  --shadow-nav: var(--dark-shadow-nav);
+  --portrait-scrim: var(--dark-portrait-scrim);
+  --footer-dots: var(--dark-footer-dots);
+  --footer-scrim: var(--dark-footer-scrim);
+
+  color-scheme: dark;
+}
+
+html {
+  overflow-x: clip;
+  scroll-behavior: smooth;
+  scroll-padding-top: 5.5rem;
+  scrollbar-color: var(--color-rule) transparent;
+}
+
+body {
+  margin: 0;
+  overflow-x: clip;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  font-variant-numeric: tabular-nums;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Darkroom typographic discipline: strictly 200 & 400 weights, >= 1.0 line-height for uppercase display */
+@layer base {
+  h1, h2, .figure-display {
+    font-family: var(--font-display);
+    font-weight: 200;
+    text-transform: uppercase;
+    line-height: 1.02;
+    letter-spacing: -0.005em;
+    text-wrap: balance;
+  }
+
+  h3 {
+    font-family: var(--font-display);
+    font-weight: 400;
+    text-transform: uppercase;
+    line-height: 1.05;
+    letter-spacing: -0.005em;
+    text-wrap: balance;
+  }
+}
+
+.font-semibold,
+.font-bold {
+  font-weight: 400;
+}
+
+/* Darkroom speck grain on architectural wells */
+.well-grained {
+  position: relative;
+  isolation: isolate;
+  background-color: var(--bg-secondary);
+}
+
+.well-grained::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  opacity: var(--grain);
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 9 -4'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E") 0 0 / 200px 200px;
+}
+
+/* Monochrome plate treatment */
+.plate-mono {
+  filter: grayscale(1) contrast(1.14) brightness(0.95);
+  transition: filter var(--dur-long) var(--ease-out), transform var(--dur-long) var(--ease-out);
+}
+
+.group:hover .plate-mono,
+.plate-mono:hover {
+  filter: grayscale(0.82) contrast(1.16) brightness(1);
+}
+
+@keyframes darkroom-heading-in {
+  from {
+    opacity: 0.25;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes darkroom-preloader-sweep {
+  from {
+    transform: scaleX(0);
+    transform-origin: left center;
+  }
+  to {
+    transform: scaleX(1);
+    transform-origin: left center;
+  }
+}
+
+.hero-name-in {
+  animation: darkroom-heading-in 520ms var(--ease-out) both;
+}
+
+.preloader-bar {
+  animation: darkroom-preloader-sweep 320ms var(--ease-out) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+}
+
+::selection {
+  background-color: var(--selection-bg);
+  color: var(--text-primary);
+}
+
+button:disabled,
+input:disabled,
+select:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+@layer components {
+  .btn-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-xs);
+    min-height: 48px;
+    padding: var(--space-sm) var(--space-lg);
+    background-color: var(--accent-amber);
+    color: var(--text-on-accent);
+    border: 1px solid var(--accent-amber);
+    border-radius: 0;
+    font-family: var(--font-display);
+    font-weight: 400;
+    font-size: 1.25rem;
+    line-height: 1;
+    text-transform: uppercase;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: opacity 150ms cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .btn-primary:hover {
+    opacity: 0.9;
+  }
+
+  .btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-xs);
+    min-height: 48px;
+    padding: var(--space-sm) var(--space-lg);
+    background-color: transparent;
+    color: var(--text-primary);
+    border: 1px solid var(--text-primary);
+    border-radius: 0;
+    font-family: var(--font-display);
+    font-weight: 400;
+    font-size: 1.25rem;
+    line-height: 1;
+    text-transform: uppercase;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: color 150ms cubic-bezier(0.4, 0, 0.2, 1), border-color 150ms cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .btn-secondary:hover {
+    border-color: var(--accent-amber);
+    color: var(--accent-amber);
+  }
+
+  .surface-panel {
+    background-color: var(--bg-surface);
+    color: var(--text-primary);
+    border: 1px solid var(--border-subtle);
+    border-radius: 0;
+  }
+
+  .editorial-link {
+    color: var(--text-primary);
+    text-decoration-line: underline;
+    text-decoration-color: var(--border-strong);
+    text-underline-offset: 4px;
+    transition: color 150ms cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 150ms cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .editorial-link:hover {
+    text-decoration-color: var(--accent-amber);
+  }
+
+  .table-row-hover {
+    border-bottom: 1px solid var(--border-subtle);
+    transition: background-color 150ms cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .table-row-hover:hover {
+    background-color: var(--bg-surface);
+  }
+
+  .tech-chip {
+    display: inline-flex;
+    align-items: center;
+    padding: var(--space-2xs) var(--space-sm);
+    font-size: var(--text-xs);
+    line-height: 1rem;
+    color: var(--text-secondary);
+    background-color: var(--bg-secondary);
+    border: 1px solid var(--border-subtle);
+    border-radius: 0;
+    white-space: nowrap;
+  }
+}
