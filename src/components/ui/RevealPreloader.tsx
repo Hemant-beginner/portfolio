@@ -24,7 +24,7 @@ const EASING_MAP: Record<BlindsEasing, [number, number, number, number]> = {
 };
 
 export const RevealPreloader: React.FC<RevealPreloaderProps> = ({
-  logoText = 'HEMANT CHOUDHARY',
+  logoText = 'HEMANT',
   backgroundColor = 'var(--bg-primary)',
   textColor = 'var(--text-primary)',
   underlineColor = 'var(--accent-amber)',

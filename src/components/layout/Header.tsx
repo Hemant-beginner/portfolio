@@ -23,14 +23,14 @@ export const Header: React.FC = () => {
         <Link
           to="/"
           onClick={() => setMobileOpen(false)}
-          aria-label="Hemant Choudhary home"
+          aria-label="Hemant home"
           className="min-h-[44px] min-w-[44px] justify-center sm:justify-start inline-flex items-center gap-2.5 text-sm font-bold text-[var(--text-primary)] hover:text-[var(--accent-amber)] transition-colors whitespace-nowrap"
         >
           <span className="w-8 h-8 rounded-full border border-[var(--border-strong)] bg-[var(--bg-surface)] flex items-center justify-center text-xs font-bold text-[var(--text-primary)]">
-            HC
+            H
           </span>
           <span className="font-heading text-sm font-bold hidden sm:inline">
-            Hemant Choudhary
+            Hemant
           </span>
         </Link>
 

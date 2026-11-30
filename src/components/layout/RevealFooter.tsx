@@ -290,7 +290,7 @@ export const RevealFooter: React.FC = () => {
 
         <div className="pt-6 border-t border-[var(--border-subtle)] flex flex-col sm:flex-row sm:items-center justify-between gap-4 text-sm text-[var(--text-secondary)]">
           <div className="flex flex-wrap items-center gap-4">
-            <span>2026 Hemant Choudhary, Admissions and Systems Engineering Portfolio</span>
+            <span>2026 Hemant, Admissions and Systems Engineering Portfolio</span>
             <Link
               to="/privacy"
               className="min-h-[44px] inline-flex items-center underline decoration-[var(--border-strong)] underline-offset-4 hover:text-[var(--accent-amber)] transition-colors"

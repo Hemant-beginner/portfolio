@@ -1,7 +1,7 @@
-# PRODUCT.md — Hemant Choudhary Portfolio
+# PRODUCT.md — Hemant Portfolio
 
 ## Product Identity
-- **Owner:** Hemant Choudhary ("Still becoming.")
+- **Owner:** Hemant ("Still becoming.")
 - **Location:** Sikar, Rajasthan, India (`UTC+5:30`)
 - **Primary Goals:** Dual-purpose personal website for **Fall 2027 international Computer Science admissions** and technical/engineering mentorship & client collaborations.
 - **Core Rule:** Evidence over adjectives—every project, timeline chapter, and athletic record maps directly to verified history with zero inflated metrics.

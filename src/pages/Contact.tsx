@@ -113,7 +113,7 @@ export const Contact: React.FC = () => {
                   <LinkedinIcon size={20} className="text-[var(--accent-cyan)]" />
                   <div>
                     <h2 className="font-heading text-base font-bold text-[var(--text-primary)]">LinkedIn</h2>
-                    <span className="text-xs text-[var(--text-muted)]">Hemant Choudhary</span>
+                    <span className="text-xs text-[var(--text-muted)]">Hemant</span>
                   </div>
                 </div>
                 <ArrowUpRight size={16} className="text-[var(--text-muted)]" aria-hidden="true" />

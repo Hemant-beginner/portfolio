@@ -79,7 +79,7 @@ export const Home: React.FC = () => {
               className="hero-name-in text-[var(--text-primary)]"
               style={{ fontSize: 'clamp(4rem, 8.6vw, 8rem)', lineHeight: 1.0 }}
             >
-              Hemant Choudhary
+              Hemant
             </h1>
 
             <p className="text-xl sm:text-2xl text-[var(--text-secondary)] leading-relaxed max-w-[46ch] min-h-[4rem] sm:min-h-[3.75rem]">
@@ -145,7 +145,7 @@ export const Home: React.FC = () => {
             <div className="w-full max-w-[460px] aspect-[4/4.7] overflow-hidden border border-[var(--border-subtle)] bg-[var(--bg-secondary)]">
               <img
                 src="/hemant-portrait.webp"
-                alt="Portrait of Hemant Choudhary"
+                alt="Portrait of Hemant"
                 width={920}
                 height={1081}
                 loading="eager"

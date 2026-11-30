@@ -1,6 +1,6 @@
-# Hemant Choudhary — Still becoming.
+# Hemant — Still becoming.
 
-Personal portfolio, engineering showcase, and admissions chronicle for **Hemant Choudhary** (Sikar, Rajasthan — Fall 2027 Computer Science applicant).
+Personal portfolio, engineering showcase, and admissions chronicle for **Hemant** (Sikar, Rajasthan — Fall 2027 Computer Science applicant).
 
 Built with **React 19**, **TypeScript**, **Vite 8**, **Tailwind CSS v4**, **Three.js**, and **Framer Motion**, styled around a dual-theme **Darkroom** aesthetic (`amber` dark mode and `fibre-paper` light mode) with self-hosted typography (`Sofia Sans Extra Condensed` + `Barlow`).
 

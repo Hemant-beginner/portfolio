@@ -2,7 +2,7 @@ import type { SiteConfig } from './types';
 
 export const siteConfig: SiteConfig = {
   name: 'Hemant',
-  fullName: 'Hemant Choudhary',
+  fullName: 'Hemant',
   headline: 'Still becoming.',
   subheadline: 'Aspiring computer scientist, independent builder, and athlete from Sikar, Rajasthan.',
   email: 'HEMANTCHOUDHARYSIKAR23@GMAIL.COM',
