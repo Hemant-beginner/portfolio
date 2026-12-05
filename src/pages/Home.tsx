@@ -4,7 +4,7 @@ import { projects } from '../content/projects';
 import { journeyMilestones } from '../content/journey';
 import { basketballData } from '../content/basketball';
 import { siteConfig } from '../content/siteConfig';
-import { ArrowRight, Copy, Check } from 'lucide-react';
+import { ArrowRight, ArrowLeft, Copy, Check } from 'lucide-react';
 import { SystemArchitectureWorkbench } from '../components/ui/SystemArchitectureWorkbench';
 import { SpotlightCard } from '../components/SpotlightCard';
 import { TypingLoopText } from '../components/ui/TypingLoopText';
@@ -12,13 +12,62 @@ import { RevealSection } from '../components/ui/RevealSection';
 
 const KEY_MILESTONES = journeyMilestones.filter((m) => m.turningPoint);
 
-const EDITION_FIGURES = [
-  { figure: String(projects.length).padStart(2, '0'), label: 'Shipped systems & client builds' },
-  { figure: '05:30', label: 'Morning court arrival, U19 captain' },
+interface AchievementSlide {
+  figure: string;
+  label: string;
+  note?: string;
+  highlight?: boolean;
+}
+
+const ACHIEVEMENT_SLIDES: AchievementSlide[] = [
+  {
+    figure: 'samrish.in',
+    label: 'First paid client launch (Next.js 15 & React 19)',
+    note: 'Main highlight · Commercial delivery',
+    highlight: true,
+  },
+  {
+    figure: '05:30 AM',
+    label: 'U19 basketball team captain & junior mentor',
+    note: 'Main highlight · Leadership',
+    highlight: true,
+  },
   {
     figure: '76.40%',
     label: 'Class 12 boards on 4.5h sleep',
     note: 'Calculated using top 5 subjects',
+    highlight: true,
+  },
+  {
+    figure: 'Skill Manager',
+    label: 'Shipped Rust/Tauri v0.1.0 & 19-tool MCP server',
+    note: 'Main highlight · Systems',
+    highlight: true,
+  },
+  {
+    figure: '3rd Place',
+    label: 'Plasana District U19 basketball tournament (2024)',
+    note: 'Athletics milestone',
+  },
+  {
+    figure: '4 Awards',
+    label: 'Academic excellence honors in Class 12 pre-boards',
+    note: 'Academic record',
+  },
+  {
+    figure: 'Second Brain',
+    label: 'Built offline-first Kotlin Android app (v0.2.1)',
+    note: 'Mobile systems',
+  },
+  {
+    figure: 'Orbit v1.2.6',
+    label: 'Shipped Electron + Win32 Windows radial launcher',
+    note: 'Desktop tooling',
+  },
+  {
+    figure: 'Sikar Portal',
+    label: 'Led 4-student civic web team for 1-year uptime',
+    note: 'Class 9 leadership',
   },
 ];
 
@@ -49,6 +98,29 @@ export const Home: React.FC = () => {
     KEY_MILESTONES[0]?.id ?? journeyMilestones[0]?.id ?? ''
   );
   const [copiedEmail, setCopiedEmail] = useState(false);
+  const [achievementPage, setAchievementPage] = useState(0);
+  const [sliderPaused, setSliderPaused] = useState(false);
+
+  const pageSize = 3;
+  const totalPages = Math.ceil(ACHIEVEMENT_SLIDES.length / pageSize);
+  const visibleAchievements = ACHIEVEMENT_SLIDES.slice(
+    achievementPage * pageSize,
+    achievementPage * pageSize + pageSize
+  );
+
+  React.useEffect(() => {
+    if (sliderPaused) return;
+    if (
+      typeof window !== 'undefined' &&
+      window.matchMedia('(prefers-reduced-motion: reduce)').matches
+    ) {
+      return;
+    }
+    const timer = window.setInterval(() => {
+      setAchievementPage((p) => (p + 1) % totalPages);
+    }, 5500);
+    return () => window.clearInterval(timer);
+  }, [sliderPaused, totalPages]);
 
   const selectedProject = projects.find((p) => p.id === selectedProjectId) ?? projects[0];
   const selectedMilestone =
@@ -165,23 +237,80 @@ export const Home: React.FC = () => {
         </div>
       </section>
 
-      {/* Monumental Hairline Edition Strip */}
+      {/* Monumental Hairline Achievements Slider */}
       <RevealSection className="py-12 border-b border-[var(--border-subtle)]">
-        <div className="grid grid-cols-1 md:grid-cols-3 divide-y md:divide-y-0 md:divide-x divide-[var(--border-subtle)]">
-          {EDITION_FIGURES.map((item) => (
-            <div key={item.label} className="py-5 md:py-0 md:px-8 first:md:pl-0 last:md:pr-0">
-              <p
-                className="figure-display text-[var(--text-primary)] tabular-nums"
-                style={{ fontSize: 'clamp(4.25rem, 7.5vw, 6.75rem)', lineHeight: 1.0 }}
-              >
-                {item.figure}
-              </p>
-              <p className="mt-2 text-sm text-[var(--text-muted)]">{item.label}</p>
-              {item.note && (
-                <p className="mt-1 text-xs text-[var(--text-muted)]">{item.note}</p>
-              )}
+        <div
+          onMouseEnter={() => setSliderPaused(true)}
+          onMouseLeave={() => setSliderPaused(false)}
+        >
+          <div className="flex flex-wrap items-center justify-between gap-4 mb-8">
+            <div className="flex items-baseline gap-3">
+              <span className="text-xs text-[var(--accent-amber)] tabular-nums">
+                {String(achievementPage + 1).padStart(2, '0')} / {String(totalPages).padStart(2, '0')}
+              </span>
+              <span className="text-sm text-[var(--text-muted)]">
+                Key achievements &amp; highlights
+              </span>
             </div>
-          ))}
+
+            <div className="flex items-center gap-2">
+              {Array.from({ length: totalPages }).map((_, i) => (
+                <button
+                  key={i}
+                  type="button"
+                  onClick={() => setAchievementPage(i)}
+                  aria-label={`Show achievement group ${i + 1}`}
+                  className={`min-h-[44px] min-w-[44px] px-3 border text-xs tabular-nums transition-colors cursor-pointer ${
+                    achievementPage === i
+                      ? 'border-[var(--accent-amber)] bg-[var(--accent-amber)] text-[var(--text-on-accent)]'
+                      : 'border-[var(--border-subtle)] text-[var(--text-muted)] hover:border-[var(--accent-amber)] hover:text-[var(--text-primary)]'
+                  }`}
+                >
+                  0{i + 1}
+                </button>
+              ))}
+              <button
+                type="button"
+                onClick={() => setAchievementPage((p) => (p - 1 + totalPages) % totalPages)}
+                aria-label="Previous achievements"
+                className="min-h-[44px] min-w-[44px] inline-flex items-center justify-center border border-[var(--border-subtle)] text-[var(--text-primary)] hover:border-[var(--accent-amber)] hover:text-[var(--accent-amber)] transition-colors cursor-pointer"
+              >
+                <ArrowLeft size={15} aria-hidden="true" />
+              </button>
+              <button
+                type="button"
+                onClick={() => setAchievementPage((p) => (p + 1) % totalPages)}
+                aria-label="Next achievements"
+                className="min-h-[44px] min-w-[44px] inline-flex items-center justify-center border border-[var(--border-subtle)] text-[var(--text-primary)] hover:border-[var(--accent-amber)] hover:text-[var(--accent-amber)] transition-colors cursor-pointer"
+              >
+                <ArrowRight size={15} aria-hidden="true" />
+              </button>
+            </div>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 divide-y md:divide-y-0 md:divide-x divide-[var(--border-subtle)]">
+            {visibleAchievements.map((item) => (
+              <div
+                key={item.figure}
+                className={`py-5 md:py-0 md:px-8 first:md:pl-0 last:md:pr-0 ${
+                  item.highlight ? 'border-l-2 border-l-[var(--accent-amber)] md:border-l-0' : ''
+                }`}
+              >
+                <p
+                  className={`figure-display tabular-nums ${
+                    item.highlight ? 'text-[var(--accent-amber)]' : 'text-[var(--text-primary)]'
+                  }`}
+                  style={{ fontSize: 'clamp(3.25rem, 6vw, 5.5rem)', lineHeight: 1.0 }}
+                >
+                  {item.figure}
+                </p>
+                <p className="mt-2 text-sm text-[var(--text-primary)]">{item.label}</p>
+                {item.note && (
+                  <p className="mt-1 text-xs text-[var(--text-muted)]">{item.note}</p>
+                )}
+              </div>
+            ))}
+          </div>
         </div>
       </RevealSection>
 
