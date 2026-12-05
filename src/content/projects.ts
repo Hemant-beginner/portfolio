@@ -8,7 +8,7 @@ export const projects: Project[] = [
     oneLiner: 'Live client website developed and deployed for a Jaipur sound healing studio.',
     category: 'Client Work',
     status: 'completed',
-    period: 'Gap Year (2025 to 2026)',
+    period: 'Gap Year (2026 to 2027)',
     problem:
       'The client needed a fast, dependable commercial storefront to present sessions, philosophy, FAQs, and booking inquiries cleanly across mobile networks.',
     context:

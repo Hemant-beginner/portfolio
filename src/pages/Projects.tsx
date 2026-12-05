@@ -115,7 +115,7 @@ export const Projects: React.FC = () => {
             </div>
             <figcaption className="flex items-center justify-between text-xs text-[var(--text-muted)]">
               <span>Plate 01 · Featured live build: samrish.in</span>
-              <span className="tabular-nums">2025 to 2026</span>
+              <span className="tabular-nums">2026 to 2027</span>
             </figcaption>
           </figure>
         </div>
