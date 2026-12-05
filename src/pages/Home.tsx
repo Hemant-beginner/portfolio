@@ -15,13 +15,17 @@ const KEY_MILESTONES = journeyMilestones.filter((m) => m.turningPoint);
 const EDITION_FIGURES = [
   { figure: String(projects.length).padStart(2, '0'), label: 'Shipped systems & client builds' },
   { figure: '05:30', label: 'Morning court arrival, U19 captain' },
-  { figure: '72.6%', label: 'Class 12 boards on 4.5h sleep' },
+  {
+    figure: '76.40%',
+    label: 'Class 12 boards on 4.5h sleep',
+    note: 'Calculated using top 5 subjects',
+  },
 ];
 
 const CONVICTIONS = [
   {
     index: '01',
-    label: 'Class 12 boards, 72.6%',
+    label: 'Class 12 boards, 76.40% (top 5 subjects)',
     quote: 'Never think you can overcome a year-long problem in a single month.',
     note: 'Balancing 3 to 4 hours of basketball with 4.5 hours of sleep taught me daily consistency beats late heroics.',
   },
@@ -173,6 +177,9 @@ export const Home: React.FC = () => {
                 {item.figure}
               </p>
               <p className="mt-2 text-sm text-[var(--text-muted)]">{item.label}</p>
+              {item.note && (
+                <p className="mt-1 text-xs text-[var(--text-muted)]">{item.note}</p>
+              )}
             </div>
           ))}
         </div>

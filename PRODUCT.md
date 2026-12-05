@@ -7,7 +7,7 @@
 - **Core Rule:** Evidence over adjectives—every project, timeline chapter, and athletic record maps directly to verified history with zero inflated metrics.
 
 ## Audience & Surfaces
-1. **University Admissions Readers & Faculty (`/`, `/about`, `/journey`, `/basketball`):** Need clear narrative arc, honest reflection on setbacks (72.6% Class 12 Boards, Gap Year rebuilding), and verifiable leadership (U19 Basketball Captaincy, Sikar City Portal).
+1. **University Admissions Readers & Faculty (`/`, `/about`, `/journey`, `/basketball`):** Need clear narrative arc, honest reflection on setbacks (76.40% Class 12 Boards, top 5 subjects; Gap Year rebuilding), and verifiable leadership (U19 Basketball Captaincy, Sikar City Portal).
 2. **Engineers, Founders & Clients (`/projects`, `/projects/:slug`, `/contact`):** Evaluate real shipped deliverables (`samrish.in`), architectural trade-offs, code discipline, and direct contact channels.
 
 ## Surface Mode
