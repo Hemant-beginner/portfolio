@@ -39,10 +39,21 @@ const ACHIEVEMENT_SLIDES: AchievementSlide[] = [
     highlight: true,
   },
   {
+    figure: 'Agent Control',
+    label: 'Built Tauri v2 + Rust agent orchestration plane (v0.4.3)',
+    note: 'Main highlight · Systems',
+    highlight: true,
+  },
+  {
     figure: 'Skill Manager',
     label: 'Shipped Rust/Tauri v0.1.0 & 19-tool MCP server',
     note: 'Main highlight · Systems',
     highlight: true,
+  },
+  {
+    figure: 'Second Brain',
+    label: 'Built offline-first Kotlin Android app (v0.2.1)',
+    note: 'Mobile systems',
   },
   {
     figure: '3rd Place',
@@ -53,11 +64,6 @@ const ACHIEVEMENT_SLIDES: AchievementSlide[] = [
     figure: '4 Awards',
     label: 'Academic excellence honors in Class 12 pre-boards',
     note: 'Academic record',
-  },
-  {
-    figure: 'Second Brain',
-    label: 'Built offline-first Kotlin Android app (v0.2.1)',
-    note: 'Mobile systems',
   },
   {
     figure: 'Sikar Portal',
