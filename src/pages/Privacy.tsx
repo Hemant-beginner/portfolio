@@ -41,10 +41,10 @@ export const Privacy: React.FC = () => {
             </p>
             <ul className="list-disc pl-5 flex flex-col gap-1.5 text-sm">
               <li>
-                <code>hemant-theme</code> — remembers your Darkroom amber or fibre-paper theme preference.
+                <code>hemant-theme</code>: remembers your Darkroom amber or fibre-paper theme preference.
               </li>
               <li>
-                <code>hemant-athlete-physical-profile-v1</code> — saves optional edits you make in the 3D physical dummy on the Athletics page. You can clear it anytime using Reset or browser site-data settings.
+                <code>hemant-athlete-physical-profile-v1</code>: saves optional edits you make in the 3D physical dummy on the Athletics page. You can clear it anytime using Reset or browser site-data settings.
               </li>
             </ul>
           </div>

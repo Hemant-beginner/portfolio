@@ -32,7 +32,7 @@ export const projects: Project[] = [
     oneLiner: 'Local-first Rust/Tauri control plane and 19-tool MCP server for agent capabilities.',
     category: 'Systems & Tools',
     status: 'completed',
-    period: '2026',
+    period: '2026 to 2027',
     problem:
       'Managing agent skills, MCP servers, tools, and workflows across multiple IDEs and sessions lacked unified discovery, permission policies, and approval-gated installs.',
     context:
@@ -56,7 +56,7 @@ export const projects: Project[] = [
     oneLiner: 'Local-first Kotlin/Jetpack Compose memory app with FTS indexing and biometric lock.',
     category: 'Systems & Tools',
     status: 'completed',
-    period: '2026',
+    period: '2026 to 2027',
     problem:
       'Personal notes and memories needed private, offline-first full-text search, clear confidence boundaries, and reliable biometric authentication on Android.',
     context:
@@ -79,7 +79,7 @@ export const projects: Project[] = [
     oneLiner: 'Windows radial launcher built with Electron, TypeScript, and Win32 process integration.',
     category: 'Systems & Tools',
     status: 'completed',
-    period: '2026',
+    period: '2026 to 2027',
     problem:
       'Switching quickly between apps, scripts, and games on Windows required a fast keyboard/cursor-centered radial launcher without heavy desktop shell bloat.',
     context:
@@ -102,7 +102,7 @@ export const projects: Project[] = [
     oneLiner: 'Tauri v2 + Rust desktop control plane for autonomous agent orchestration and review.',
     category: 'Systems & Tools',
     status: 'in-progress',
-    period: '2026',
+    period: '2026 to 2027',
     problem:
       'Managing asynchronous coding agents requires structured monitoring, interruptible execution, Rust-backed safety boundaries, and non-blocking log streaming.',
     context:
@@ -127,7 +127,7 @@ export const projects: Project[] = [
     oneLiner: 'Windows scanning workspace and native scanner bridge for the HP LaserJet M1005 MFP.',
     category: 'Systems & Tools',
     status: 'completed',
-    period: '2026',
+    period: '2026 to 2027',
     problem:
       'Legacy HP LaserJet M1005 scanner utilities felt dated and lacked direct multi-page PDF assembly in a clean modern workspace.',
     context:
@@ -173,7 +173,7 @@ export const projects: Project[] = [
     oneLiner: 'Multi-page personal portfolio built on evidence, accessibility, and zero inflated metrics.',
     category: 'Full-Stack Web',
     status: 'completed',
-    period: '2026',
+    period: '2026 to 2027',
     problem:
       'Needed an authentic digital presence for international university admissions and technical opportunities without generic AI clichés or fake stats.',
     context:
@@ -198,7 +198,7 @@ export const projects: Project[] = [
     oneLiner: 'Planned 3D monument tourism landing page with walking avatar and enquiry-first booking.',
     category: 'Client Work',
     status: 'concept',
-    period: 'Planned (2026)',
+    period: 'Planned (2026 to 2027)',
     problem:
       'Traditional tourism sites hide curated experiences behind cluttered checkout funnels instead of an immersive visual arrival and direct enquiry flow.',
     context:
@@ -221,7 +221,7 @@ export const projects: Project[] = [
     oneLiner: 'Planned Rust & Tauri v2 desktop notch utility with drag-and-drop stash and local AI blocks.',
     category: 'Systems & Tools',
     status: 'concept',
-    period: 'Planned (2026)',
+    period: 'Planned (2026 to 2027)',
     problem:
       'Moving text, images, links, and files between apps on Windows interrupts focus without a transient, keyboard-triggered shelf.',
     context:
@@ -244,7 +244,7 @@ export const projects: Project[] = [
     oneLiner: 'Planned Android & web life planner built to curb distractions and structure daily habits.',
     category: 'Full-Stack Web',
     status: 'concept',
-    period: 'Planned (2026)',
+    period: 'Planned (2026 to 2027)',
     problem:
       'Generic to-do lists fail when distracting apps remain one tap away during deep study and training blocks.',
     context:

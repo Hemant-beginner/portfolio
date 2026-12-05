@@ -210,7 +210,9 @@ export const Home: React.FC = () => {
                     }`}
                 >
                   <span className="text-base truncate">
-                    <span className="text-[var(--accent-amber)] mr-3 tabular-nums">0{idx + 1}</span>
+                    <span className="text-[var(--accent-amber)] mr-3 tabular-nums">
+                      {String(idx + 1).padStart(2, '0')}
+                    </span>
                     {proj.title}
                   </span>
                   <span className="text-xs text-[var(--text-muted)] shrink-0 tabular-nums">
