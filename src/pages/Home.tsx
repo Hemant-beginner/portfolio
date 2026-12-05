@@ -60,11 +60,6 @@ const ACHIEVEMENT_SLIDES: AchievementSlide[] = [
     note: 'Mobile systems',
   },
   {
-    figure: 'Orbit v1.2.6',
-    label: 'Shipped Electron + Win32 Windows radial launcher',
-    note: 'Desktop tooling',
-  },
-  {
     figure: 'Sikar Portal',
     label: 'Led 4-student civic web team for 1-year uptime',
     note: 'Class 9 leadership',
@@ -118,7 +113,7 @@ export const Home: React.FC = () => {
     }
     const timer = window.setInterval(() => {
       setAchievementPage((p) => (p + 1) % totalPages);
-    }, 5500);
+    }, 5000);
     return () => window.clearInterval(timer);
   }, [sliderPaused, totalPages]);
 
