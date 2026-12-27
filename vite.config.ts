@@ -1,48 +1,12 @@
-import tailwindcss from '@tailwindcss/vite';
-import react from '@vitejs/plugin-react';
-import { defineConfig } from 'vite';
-import path from 'path';
+import { defineConfig } from "vite";
+import react from "@vitejs/plugin-react";
 
-// https://vite.dev/config/
+// Static React build. The cinematic 3D layer is intentionally absent here:
+// this bundle is the professional portfolio only.
 export default defineConfig({
-  plugins: [react(), tailwindcss()],
-  resolve: {
-    alias: {
-      '@': path.resolve(import.meta.dirname, './src'),
-    },
-  },
+  plugins: [react()],
   build: {
-    rolldownOptions: {
-      output: {
-        codeSplitting: {
-          groups: [
-            {
-              name: 'vendor-react',
-              test: /node_modules[\\/](react|react-dom|react-router|react-router-dom)[\\/]/,
-            },
-            {
-              name: 'vendor-motion',
-              test: /node_modules[\\/]framer-motion[\\/]/,
-            },
-            {
-              name: 'vendor-gsap',
-              test: /node_modules[\\/](gsap|@gsap)[\\/]/,
-            },
-            {
-              name: 'vendor-three-core',
-              test: /node_modules[\\/]three[\\/]build[\\/]three\.core/,
-            },
-            {
-              name: 'vendor-three',
-              test: /node_modules[\\/]three[\\/]/,
-            },
-            {
-              name: 'vendor-icons',
-              test: /node_modules[\\/]lucide-react[\\/]/,
-            },
-          ],
-        },
-      },
-    },
-  },
+    outDir: "dist",
+    sourcemap: false
+  }
 });

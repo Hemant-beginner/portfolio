@@ -1,25 +1,21 @@
-import React from 'react';
-import { Link } from 'react-router-dom';
-import { ArrowLeft } from 'lucide-react';
+import { Link } from "react-router-dom";
+import { usePageMeta } from "../lib/usePageMeta";
 
-export const NotFound: React.FC = () => {
+export default function NotFound() {
+  usePageMeta("Page not found - Hemant", "This page does not exist.");
+
   return (
-    <div className="py-24 flex flex-col items-center text-center gap-5">
-      <span className="text-sm font-semibold text-[var(--accent-amber)]">
-        404, route not found
-      </span>
-      <h1 className="font-heading text-4xl sm:text-5xl font-bold text-[var(--text-primary)]">
-        Page not found.
-      </h1>
-      <p className="text-base text-[var(--text-secondary)] max-w-md">
-        The route you requested does not exist or was moved.
+    <article className="not-found">
+      <p className="not-found__code" aria-hidden="true">
+        404
       </p>
-      <div className="pt-2">
-        <Link to="/" className="btn-primary">
-          <ArrowLeft size={14} aria-hidden="true" />
-          <span>Back to home</span>
-        </Link>
-      </div>
-    </div>
+      <h1>This page is not here</h1>
+      <p className="lede">
+        The address may be wrong, or the page may have moved. Nothing was lost.
+      </p>
+      <p>
+        <Link to="/">Go home</Link> or <Link to="/projects">browse projects</Link>.
+      </p>
+    </article>
   );
-};
+}

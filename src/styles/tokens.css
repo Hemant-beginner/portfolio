@@ -1,0 +1,40 @@
+/*
+ * Design tokens - one identity for both modes.
+ * Professional pages: warm ink on a deep green-black "studio" ground.
+ * Story pages: the same palette, turned into a film stage.
+ */
+:root {
+  --paper: #0f1411;
+  --paper-raised: #141a16;
+  --paper-sunk: #0b0f0c;
+  --ink: #f2edde;
+  --ink-soft: #cfc8b6;
+  --muted: #9d9b8c;
+  --line: rgba(242, 237, 222, 0.14);
+  --line-strong: rgba(242, 237, 222, 0.32);
+
+  --green: #9fc7ad;
+  --green-deep: #c0dfc9;
+  --green-soft: rgba(47, 107, 81, 0.3);
+
+  --brass: #c9a468;
+  --brass-deep: #e0bd83;
+  --brass-soft: rgba(201, 164, 104, 0.14);
+
+  --focus: #e8b878;
+  --danger: #e39a8f;
+
+  --radius-sm: 3px;
+  --radius: 5px;
+  --radius-lg: 10px;
+
+  --shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+  --shadow-soft: 0 10px 30px rgba(0, 0, 0, 0.3);
+
+  --font-display: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  --font-body: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+
+  --measure: 64ch;
+  --page: 1180px;
+  --gutter: clamp(1.1rem, 4vw, 3rem);
+}
