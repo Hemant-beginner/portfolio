@@ -1759,6 +1759,10 @@ dialog.certificate-viewer::backdrop {
   gap: 20px;
 }
 
+.exp-trigger > div {
+  min-width: 0;
+}
+
 .exp-date {
   font-family: var(--font-mono);
   font-size: 12px;
@@ -1772,6 +1776,7 @@ dialog.certificate-viewer::backdrop {
   font-size: clamp(20px, 1.8vw, 28px);
   font-weight: 700;
   color: #0a0a0a;
+  overflow-wrap: break-word;
 }
 
 .exp-org {

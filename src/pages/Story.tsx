@@ -247,6 +247,9 @@ export default function Story() {
               Still becoming.
             </h1>
             <p className="story__opening-sub">A personal documentary in eleven chapters.</p>
+            <p className="story__opening-note" style={{ marginTop: 8 }}>
+              This story is a work in progress. Chapters are still being written.
+            </p>
             <div className="story__actions">
               <button type="button" className="story__button" onClick={() => setOpening(false)}>
                 Begin the story

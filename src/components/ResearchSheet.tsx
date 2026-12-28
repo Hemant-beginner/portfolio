@@ -39,9 +39,23 @@ export default function ResearchSheet() {
                 </span>
                 <div>
                   <div className="pub-title">{res.label}</div>
-                  <div className="pub-sub">{res.value}</div>
+                  {res.label === "Class 12" ? (
+                    <div className="pub-sub">
+                      <span style={{ display: "block", fontSize: "1em", color: "#ffffff", fontWeight: 600 }}>
+                        76.4%
+                      </span>
+                      <span style={{ display: "block", fontSize: "0.86em", color: "var(--body-copy)" }}>
+                        best five subjects
+                      </span>
+                      <span style={{ display: "block", fontSize: "0.76em", color: "var(--muted)" }}>
+                        73% overall
+                      </span>
+                    </div>
+                  ) : (
+                    <div className="pub-sub">{res.value}</div>
+                  )}
                 </div>
-                <span className="meta">Verified</span>
+                <span className="meta">VERIFIED</span>
               </div>
             ))}
 

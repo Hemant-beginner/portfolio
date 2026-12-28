@@ -596,15 +596,15 @@ export default function HeroSection() {
             View projects <span aria-hidden="true">↓</span>
           </a>
           <Link to="/story" className="btn-outline">
-            Enter 3D Story <span aria-hidden="true">→</span>
+            Enter 3D Story (in progress) <span aria-hidden="true">→</span>
           </Link>
-          <button
-            type="button"
+          <a
+            href="/hemant-cv.pdf"
+            download="Hemant-CV.pdf"
             className="btn-outline"
-            onClick={() => cvDialogRef.current?.showModal()}
           >
             Download CV <span aria-hidden="true">↓</span>
-          </button>
+          </a>
         </div>
       </div>
 
@@ -700,7 +700,16 @@ export default function HeroSection() {
               ))}
               {education.results.map((r) => (
                 <li key={r.label}>
-                  <strong>{r.label}:</strong> {r.value}
+                  <strong>{r.label}:</strong>{" "}
+                  {r.label === "Class 12" ? (
+                    <span>
+                      <strong style={{ fontSize: "1.1em", color: "#ffffff" }}>76.4%</strong>{" "}
+                      <span style={{ fontSize: "0.86em" }}>best five subjects</span>{" "}
+                      <span style={{ fontSize: "0.78em", color: "var(--muted)" }}>73% overall</span>
+                    </span>
+                  ) : (
+                    r.value
+                  )}
                 </li>
               ))}
             </ul>
@@ -711,7 +720,7 @@ export default function HeroSection() {
             </div>
             <ul style={{ margin: 0, paddingLeft: 18, color: "var(--body-copy)", lineHeight: 1.7 }}>
               <li>Vibe2Ship — Coding Ninjas in collaboration with Google for Developers</li>
-              <li>Night Shift Hackathon — WeAreDevs</li>
+              <li>Night Shift Hackathon — WeMakeDevs (17–23 Dec 2026)</li>
               <li>GUVI × HCL Workshop — Design, Build &amp; Launch with AI (01 July 2026)</li>
             </ul>
           </div>

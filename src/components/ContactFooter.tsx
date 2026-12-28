@@ -264,7 +264,7 @@ export default function ContactFooter() {
             </a>
             <a href={emailRow.href}>Email</a>
             <Link to="/story" style={{ color: "var(--acid)" }}>
-              3D Story →
+              3D Story (in progress) →
             </Link>
           </div>
 

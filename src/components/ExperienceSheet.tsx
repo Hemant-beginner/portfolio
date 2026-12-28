@@ -23,23 +23,28 @@ const ROWS: JourneyRow[] = [
     org: "Sikar, Rajasthan · US CS Applicant",
     summary: education.now,
     bullets: [
-      `SAT: ${education.results[2].value}`,
-      `JEE Main: ${education.results[1].value}`,
+      `SAT: ${education.results[3].value}`,
+      `JEE Main: ${education.results[2].value}`,
       `Next: ${education.next}`
     ]
   },
   {
     period: "2026",
     title: "Hackathons & AI Workshops",
-    org: "Coding Ninjas × Google · WeAreDevs · GUVI × HCL",
+    org: "Coding Ninjas × Google · WeMakeDevs · GUVI × HCL",
     summary:
       "Participated in rapid build hackathons and hands-on AI application workshops.",
     bullets: [
-      "Night Shift Hackathon — WeAreDevs (recent)",
+      "Night Shift Hackathon — WeMakeDevs, sponsored by Sonar & Future AGI (17–23 Dec 2026)",
       "Vibe2Ship — India's Biggest Vibe Coding Hackathon, organized by Coding Ninjas in collaboration with Google for Developers",
       "GUVI × HCL Workshop — \"Design, Build & Launch with AI\" (01 July 2026)"
     ],
     certs: [
+      {
+        title: "Night Shift — WeMakeDevs",
+        file: "/certificates/night-shift-wemakedevs.pdf",
+        type: "pdf"
+      },
       {
         title: "GUVI × HCL — Design, Build & Launch with AI",
         file: "/certificates/guvi-hcl-ai-workshop.png",
@@ -53,22 +58,37 @@ const ROWS: JourneyRow[] = [
     ]
   },
   {
-    period: "Class of 2026",
-    title: education.schools[0].name,
-    org: education.schools[0].detail,
+    period: "Classes 6–8",
+    title: "Matrix High School",
+    org: "Classes 6-8",
     summary:
-      "Balanced Class 12 studies alongside basketball captaincy, training, and independent web work.",
-    bullets: [`Class 12: ${education.results[0].value}`, ...education.leadership]
+      "First pulled toward computers through Scratch in Class 6, building an early curiosity for how software works.",
+    bullets: [
+      "Started programming with Scratch in Class 6",
+      "Built early foundations in logic, mathematics, and problem-solving"
+    ]
   },
   {
-    period: "Classes 6–10",
-    title: education.schools[1].name,
-    org: education.schools[1].detail,
+    period: "Classes 9–10",
+    title: "Chitrakoot Public School & Research Centre",
+    org: "Classes 9-10",
     summary:
-      "First pulled toward computers through Scratch in Class 6; by Class 9 joined a team building a website for my city.",
+      "Joined a team building a website for my city in Class 9 and learned HTML, CSS, and JavaScript with a mentor around 2022.",
     bullets: [
-      "Learned HTML, CSS and JavaScript with a mentor around 2022",
-      "Completed two internships and built client websites including Samrish & Meet India Journeys"
+      "Led a team building a local city website in Class 9",
+      "Learned HTML, CSS and JavaScript and began building client websites and tools"
+    ]
+  },
+  {
+    period: "Class of 2026",
+    title: "Bhartiya Public School",
+    org: "Classes 11-12 (Class of 2026)",
+    summary:
+      "Balanced Class 12 studies alongside basketball captaincy, training, and independent web work.",
+    bullets: [
+      "Class 11: 90.00%",
+      "Class 12: 76.4% (best five subjects) · 73% overall",
+      ...education.leadership
     ]
   }
 ];

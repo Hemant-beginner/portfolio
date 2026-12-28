@@ -369,7 +369,7 @@ export default function AboutJourney() {
                   <>
                     <div className="stat-squircle">
                       <strong>U-19 Captain</strong>
-                      <span>Trained from centre to guard; led early warm-ups &amp; taught juniors</span>
+                      <span>Moved from centre to forward; led early warm-ups &amp; taught juniors</span>
                     </div>
                     <div className="stat-squircle">
                       <strong>Sports Captain</strong>
@@ -385,7 +385,7 @@ export default function AboutJourney() {
                     </div>
                     <div className="stat-squircle">
                       <strong>90th %ile</strong>
-                      <span>JEE Main without formal coaching · Class 12: 76.4% (top 5)</span>
+                      <span>JEE Main without formal coaching · Class 12: 76.4% (73% overall)</span>
                     </div>
                   </>
                 )}
@@ -424,8 +424,8 @@ export default function AboutJourney() {
                 <p>
                   By Class 9 I was part of a team building a website for my city, and around 2022 a
                   mentor taught me HTML, CSS and JavaScript. Since then I have kept building: client
-                  websites, small tools, and AI-assisted projects, alongside two internships and
-                  hackathons.
+                  websites, small tools, and AI-assisted projects, alongside hackathons and
+                  workshops.
                 </p>
               </>
             )}
@@ -454,7 +454,7 @@ export default function AboutJourney() {
               <dl className="toolkit-dl">
                 <div className="toolkit-row">
                   <dt>Night Shift</dt>
-                  <dd>Hackathon by WeAreDevs — recent build sprint</dd>
+                  <dd>Hackathon by WeMakeDevs (17–23 Dec 2026) — participation certificate</dd>
                 </div>
                 <div className="toolkit-row">
                   <dt>Vibe2Ship</dt>
@@ -513,7 +513,7 @@ export default function AboutJourney() {
                     <span>
                       {stopIndex === 2
                         ? "Build · Design · Lead & teach · Communicate · Learning"
-                        : "Vibe2Ship (Coding Ninjas × Google) · Night Shift (WeAreDevs) · GUVI × HCL"}
+                        : "Vibe2Ship (Coding Ninjas × Google) · Night Shift (WeMakeDevs) · GUVI × HCL"}
                     </span>
                   </div>
                   <div className="stat-squircle">

@@ -97,7 +97,7 @@ export default function Home({ initialSection }: { initialSection?: string }) {
               </a>
             ))}
             <Link to="/story" className="story-pill" onClick={() => setMenuOpen(false)}>
-              3D Story <span aria-hidden="true">→</span>
+              3D Story (in progress) <span aria-hidden="true">→</span>
             </Link>
           </nav>
 

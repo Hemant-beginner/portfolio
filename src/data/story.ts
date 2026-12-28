@@ -72,7 +72,7 @@ export const storyChapters: StoryChapter[] = [
     beats: [
       "03 - The Court.",
       "After Class 10, I changed schools to take basketball seriously.",
-      "I was tall enough for the centre. I wanted to move like a guard.",
+      "I was tall enough for the centre. I wanted to play as a forward.",
       "So I trained on my own.",
       "The court taught me that effort is quiet."
     ],
